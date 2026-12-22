@@ -1,0 +1,42 @@
+[
+  {
+    "id": "b1",
+    "modelId": "qwen4-35b",
+    "fecha": "2026-12-11T20:05:00Z",
+    "tokens": 5871,
+    "segundos": 54.9,
+    "tokS": 107,
+    "ramGb": 23.1,
+    "ok": true
+  },
+  {
+    "id": "b2",
+    "modelId": "qwen4-35b",
+    "fecha": "2026-12-19T22:10:00Z",
+    "tokens": 4680,
+    "segundos": 40,
+    "tokS": 117,
+    "ramGb": 23.4,
+    "ok": true
+  },
+  {
+    "id": "b3",
+    "modelId": "qwen4-35b-sc",
+    "fecha": "2026-12-11T21:40:00Z",
+    "tokens": 3975,
+    "segundos": 30.3,
+    "tokS": 131,
+    "ramGb": 23.2,
+    "ok": true
+  },
+  {
+    "id": "b4",
+    "modelId": "qwen4-35b-sc",
+    "fecha": "2026-12-11T23:15:00Z",
+    "tokens": 16000,
+    "segundos": 400,
+    "tokS": 40,
+    "ramGb": 23.9,
+    "ok": false
+  }
+]

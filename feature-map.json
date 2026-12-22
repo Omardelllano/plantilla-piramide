@@ -1,0 +1,9 @@
+{
+  "_que_es": "Mapa de funciones de la app desde el punto de vista del usuario. El smoke test recorre cada una con la app corriendo. Si agregas una función, agrégala aquí.",
+  "features": [
+    { "id": "estado-servidor", "ruta": "/", "selector": "[data-testid=estado-servidor]", "descripcion": "Tarjeta con el estado del servidor local" },
+    { "id": "tabla-benchmarks", "ruta": "/", "selector": "[data-testid=tabla-benchmarks] tbody tr", "descripcion": "Tabla de benchmarks con al menos una corrida" },
+    { "id": "promedio", "ruta": "/", "selector": "[data-testid=promedio-toks] strong", "descripcion": "Promedio de tok/s" },
+    { "id": "tabla-modelos", "ruta": "/", "selector": "[data-testid=tabla-modelos] tbody tr", "descripcion": "Tabla de modelos" }
+  ]
+}

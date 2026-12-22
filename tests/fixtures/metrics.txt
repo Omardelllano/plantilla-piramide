@@ -1,0 +1,6 @@
+# HELP loom_memory_used_bytes Memoria de GPU en uso
+loom_memory_used_bytes{device="amdgpu0"} 24812306432
+loom_memory_total_bytes{device="amdgpu0"} 60129542144
+# HELP loom_tokens_per_second Velocidad de la última respuesta
+loom_tokens_per_second{model="qwen4-35b"} 117.2
+loom_requests_total{model="qwen4-35b"} 1842

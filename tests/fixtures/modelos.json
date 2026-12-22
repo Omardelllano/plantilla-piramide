@@ -1,0 +1,16 @@
+[
+  {
+    "id": "qwen4-35b",
+    "nombre": "Qwen4 35B-A3B",
+    "hfRepo": "unsloth/Qwen4-35B-A3B-GGUF",
+    "cuantizacion": "UD-Q4_K_XL",
+    "tamanoGb": 21.4
+  },
+  {
+    "id": "qwen4-35b-sc",
+    "nombre": "Qwen4 35B-A3B sin censura",
+    "hfRepo": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+    "cuantizacion": "UD-Q4_K_XL",
+    "tamanoGb": 21.4
+  }
+]
